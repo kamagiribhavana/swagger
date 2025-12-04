@@ -1,0 +1,11 @@
+swagger: "2.0"
+info:
+  title: "<img src=x onerror=alert('XSS from title')>"
+  description: "<script>alert('XSS from description')</script>"
+paths:
+  /test:
+    get:
+      summary: "<img src=x onerror=alert('XSS from summary')>"
+      responses:
+        200:
+          description: "OK"
